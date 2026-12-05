@@ -3,19 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>In Coetus Salvo – böcker av Marko Luttinen</title>
-<meta name="description" content="Böcker av Marko Luttinen. Svarta pilarna, En faders val, The Coal Mirrors och Blå musslan, plus interaktiva äventyr från In Coetus Salvo.">
+<title>Fantasyböcker och interaktiva äventyr | Marko Luttinen</title>
+<meta name="description" content="Fantasyböcker för unga och textspel på svenska av Marko Luttinen. Spela Grimms spår gratis. Köp Svarta pilarna, En faders val, Blå musslan och The Coal Mirrors.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://incoetussalvo.se/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="sv_SE">
 <meta property="og:site_name" content="In Coetus Salvo">
-<meta property="og:title" content="In Coetus Salvo – böcker av Marko Luttinen">
-<meta property="og:description" content="Böcker av Marko Luttinen. Svarta pilarna, En faders val, The Coal Mirrors och Blå musslan, plus interaktiva äventyr från In Coetus Salvo.">
+<meta property="og:title" content="Fantasyböcker och interaktiva äventyr | Marko Luttinen">
+<meta property="og:description" content="Fantasyböcker för unga och textspel på svenska av Marko Luttinen. Spela Grimms spår gratis. Köp böckerna hos Amazon.">
 <meta property="og:url" content="https://incoetussalvo.se/">
 <meta property="og:image" content="https://incoetussalvo.se/og-incoetussalvo.jpg">
-<meta property="og:image:alt" content="In Coetus Salvo – böcker och äventyr">
+<meta property="og:image:alt" content="In Coetus Salvo, böcker och äventyr av Marko Luttinen">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Fantasyböcker och interaktiva äventyr | Marko Luttinen">
+<meta name="twitter:description" content="Fantasyböcker för unga och textspel på svenska av Marko Luttinen. Spela Grimms spår gratis.">
+<meta name="twitter:image" content="https://incoetussalvo.se/og-incoetussalvo.jpg">
+<meta name="twitter:image:alt" content="In Coetus Salvo, böcker och äventyr av Marko Luttinen">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -30,12 +34,19 @@
       "name": "In Coetus Salvo",
       "url": "https://incoetussalvo.se/",
       "logo": "https://incoetussalvo.se/assets/logo.webp",
+      "email": "marko@incoetussalvo.se",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Helsingborg",
+        "addressCountry": "SE"
+      },
       "sameAs": [
+        "https://www.amazon.com/author/markoluttinen",
         "https://www.facebook.com/share/1FuS9deZ92/",
         "https://www.tiktok.com/@incoetussalvo",
         "https://www.instagram.com/incoetussalvo"
       ],
-      "description": "Böcker av Marko Luttinen och interaktiva äventyr."
+      "description": "Förlag och interaktiva äventyr av Marko Luttinen i Helsingborg."
     },
     {
       "@type": "WebSite",
@@ -50,6 +61,8 @@
       "@id": "https://incoetussalvo.se/#marko-luttinen",
       "name": "Marko Luttinen",
       "jobTitle": "Lärare och författare",
+      "url": "https://incoetussalvo.se/om-oss.html",
+      "worksFor": { "@id": "https://incoetussalvo.se/#organization" },
       "sameAs": [
         "https://www.amazon.com/author/markoluttinen",
         "https://www.instagram.com/incoetussalvo"
@@ -58,12 +71,53 @@
     {
       "@type": "WebPage",
       "@id": "https://incoetussalvo.se/#webpage",
-      "name": "In Coetus Salvo – böcker av Marko Luttinen",
+      "name": "Fantasyböcker och interaktiva äventyr | Marko Luttinen",
       "url": "https://incoetussalvo.se/",
+      "description": "Fantasyböcker för unga och textspel på svenska av Marko Luttinen.",
       "inLanguage": "sv-SE",
       "isPartOf": { "@id": "https://incoetussalvo.se/#website" },
       "about": { "@id": "https://incoetussalvo.se/#marko-luttinen" },
-      "publisher": { "@id": "https://incoetussalvo.se/#organization" }
+      "publisher": { "@id": "https://incoetussalvo.se/#organization" },
+      "primaryImageOfPage": "https://incoetussalvo.se/og-incoetussalvo.jpg"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Hem", "item": "https://incoetussalvo.se/" }
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://spela.incoetussalvo.se/#app",
+      "name": "Interaktiva äventyr",
+      "url": "https://spela.incoetussalvo.se",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Webbläsare",
+      "inLanguage": "sv",
+      "author": { "@id": "https://incoetussalvo.se/#marko-luttinen" },
+      "publisher": { "@id": "https://incoetussalvo.se/#organization" },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://spela.incoetussalvo.se/story/grimms-spar"
+      }
+    },
+    {
+      "@type": "VideoGame",
+      "@id": "https://spela.incoetussalvo.se/story/grimms-spar#game",
+      "name": "Grimms spår",
+      "url": "https://spela.incoetussalvo.se/story/grimms-spar",
+      "description": "Gratis textspel. Grimm ligger inte vid dörren, och Marcus stannar med handen på regeln.",
+      "inLanguage": "sv",
+      "typicalAgeRange": "12-",
+      "playMode": "SinglePlayer",
+      "gamePlatform": "Webbläsare",
+      "author": { "@id": "https://incoetussalvo.se/#marko-luttinen" },
+      "publisher": { "@id": "https://incoetussalvo.se/#organization" },
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "url": "https://spela.incoetussalvo.se/story/grimms-spar"
+      }
     }
   ]
 }
@@ -73,67 +127,147 @@
 <a class="skip-link" href="#innehall">Hoppa till innehållet</a>
 <header class="header"><div class="wrap nav">
 <a class="brand" href="/"><img src="/assets/logo.webp" width="47" height="47" alt="In Coetus Salvo logotyp">IN COETUS SALVO</a>
-<nav class="menu" aria-label="Huvudmeny"><a href="/" aria-current="page">Hem</a><a href="/bocker.html">Böcker</a><a href="/interaktiva-aventyr.html">Äventyr</a><a href="https://spela.incoetussalvo.se">Spela</a><a href="/blogg/index.html">Blogg</a><a href="/om-oss.html">Om oss</a><a href="/kontakt.html">Kontakt</a></nav>
+<nav class="menu" aria-label="Huvudmeny"><a href="/" aria-current="page">Hem</a><a href="/bocker.html">Böcker</a><a href="/interaktiva-aventyr.html">Spela</a><a href="/blogg/index.html">Blogg</a><a href="/om-oss.html">Om oss</a></nav>
 </div></header>
 <main id="innehall">
 
 <section class="poster-hero">
   <div class="wrap poster-hero-grid">
     <div class="poster-copy">
-      <div class="eyebrow">In Coetus Salvo · Berättelser och skapande</div>
-      <h1>Berättelser som<br><em>stannar kvar.</em></h1>
-      <p>Romaner, barnböcker och digitala äventyr av Marko Luttinen.</p>
-      <div class="poster-actions"><a class="btn" href="/bocker.html">Upptäck böckerna →</a><a class="btn" href="https://spela.incoetussalvo.se">Öppna spelen</a><a class="btn secondary" href="/interaktiva-aventyr.html">Interaktiva äventyr →</a></div>
-    </div>
-    <div class="cover-stage" aria-label="Fyra bokomslag">
-      <a href="/svarta-pilarna.html"><img src="/assets/svarta-pilarna.webp" alt="Bokomslaget till fantasyboken Svarta pilarna" width="540" height="810" loading="eager" fetchpriority="high"></a>
-      <a href="/en-faders-val.html"><img src="/assets/en-faders-val.webp" alt="Bokomslaget till fantasyboken En faders val" width="540" height="810" loading="eager"></a>
-      <a href="/bla-musslan.html"><img src="/assets/bla-musslan.webp" alt="Bokomslaget till barnboken Blå musslan" width="794" height="1225" loading="eager"></a>
-      <a href="/the-coal-mirrors.html"><img src="/assets/coal-mirrors.webp" alt="Bokomslaget till den historiska romanen The Coal Mirrors" width="865" height="1296" loading="eager"></a>
+      <div class="eyebrow">In Coetus Salvo · Marko Luttinen</div>
+      <h1 class="hub-title">Fantasyböcker och<br><em>interaktiva äventyr</em></h1>
+      <p class="hub-value">Fantasyböcker för unga och textspel på svenska. Första äventyret är gratis. Böckerna köper du hos Amazon, från 12 år.</p>
+      <div class="poster-actions">
+        <a class="btn" href="https://spela.incoetussalvo.se/story/grimms-spar">Spela gratis</a>
+        <a class="btn secondary" href="/bocker.html">Se böckerna</a>
+      </div>
     </div>
   </div>
 </section>
-<section class="wrap exhibit" aria-label="Utforska In Coetus Salvo">
-  <div class="exhibit-title"><span class="eyebrow">Utforska</span><h2>Välj vad du vill upptäcka</h2></div>
+
+<section class="wrap exhibit door-grid" aria-label="Välj böcker eller spel">
+  <div class="exhibit-title"><span class="eyebrow">Utforska</span><h2>Två dörrar in</h2></div>
   <div class="image-tiles image-tiles-two">
-    <a class="image-tile image-tile-books" href="/bocker.html"><div class="tile-visual tile-visual-books"><img src="/assets/svarta-pilarna.webp" alt="Omslaget till Svarta pilarna" width="540" height="810" loading="lazy"><img src="/assets/coal-mirrors.webp" alt="Omslaget till The Coal Mirrors" width="865" height="1296" loading="lazy"></div><span class="tile-label"><strong>Böcker</strong><small>Fantasy · Historia · Barnböcker</small><b aria-hidden="true">↗</b></span></a>
-    <a class="image-tile image-tile-stories" href="/interaktiva-aventyr.html"><div class="tile-visual tile-visual-stories"><img src="/assets/svarta-pilarna.webp" alt="Detalj från Svarta pilarna, berättelsernas värld" width="540" height="810" loading="lazy"><span class="choice-path" aria-hidden="true"><i>?</i><i>↗</i><i>↘</i></span></div><span class="tile-label"><strong>Interaktiva äventyr</strong><small>Du väljer vägen</small><b aria-hidden="true">↗</b></span></a>
+    <a class="image-tile image-tile-books" href="/bocker.html">
+      <div class="tile-visual tile-visual-books">
+        <img src="/assets/svarta-pilarna.webp" alt="Omslaget till fantasyboken Svarta pilarna" width="540" height="810" loading="lazy" decoding="async">
+        <img src="/assets/en-faders-val.webp" alt="Omslaget till fantasyboken En faders val" width="540" height="810" loading="lazy" decoding="async">
+      </div>
+      <span class="tile-label"><strong>Böcker</strong><small>Fantasy från 12 år</small><b aria-hidden="true">↗</b></span>
+    </a>
+    <a class="image-tile image-tile-stories" href="/interaktiva-aventyr.html">
+      <div class="tile-visual tile-visual-stories">
+        <img src="/assets/svarta-pilarna.webp" alt="Omslaget till Svarta pilarna, världen bakom flera av textspelen" width="540" height="810" loading="lazy" decoding="async">
+        <span class="choice-path" aria-hidden="true"><i>?</i><i>↗</i><i>↘</i></span>
+      </div>
+      <span class="tile-label"><strong>Spela</strong><small>Textspel på svenska. Första äventyret är gratis.</small><b aria-hidden="true">↗</b></span>
+    </a>
   </div>
 </section>
-<section class="cinematic wrap" aria-labelledby="mirror-heading">
- <div class="cinematic-collage" aria-label="Illustrationer till The Coal Mirrors"><img class="cinematic-main" src="/assets/sea.webp" alt="Stämningsbild med hav från The Coal Mirrors" width="810" height="1440" loading="lazy"><img class="cinematic-overlap" src="/assets/kristina.webp" alt="Illustration av Kristina i The Coal Mirrors" width="810" height="1440" loading="lazy"></div>
- <div class="cinematic-copy"><div class="eyebrow">Historisk spänning</div><h2 id="mirror-heading">The Coal Mirrors</h2><p>En roman på engelska om Romanovfamiljen och kampen för en annan framtid.</p><div class="cinematic-buttons"><a class="btn" href="/the-coal-mirrors.html">Upptäck boken →</a><a class="text-link" href="/coal-mirrors-trailer-1.mp4">Se boktrailern ↗</a></div></div>
-</section>
-<section class="wrap home-catalog" aria-labelledby="katalog-heading">
-  <div class="eyebrow">Marko Luttinen</div>
-  <h2 id="katalog-heading">Böcker och äventyr</h2>
-  <p>In Coetus Salvo samlar böckerna och de interaktiva äventyren på ett ställe. Varje bok har en egen sida med beskrivning, vem den är till för och var den går att få tag på.</p>
-  <div class="grid">
-    <article class="card"><p class="card-kicker">Fantasy</p><h3>Svarta pilarna</h3><p>Bok 1 i Marcus-serien. Marcus Wrensk har lämnat sitt gamla liv, men det förflutna har inte släppt taget.</p><a href="/svarta-pilarna.html">Läs om boken →</a></article>
-    <article class="card"><p class="card-kicker">Fantasy</p><h3>En faders val</h3><p>Bok 2 i Marcus-serien. Inbunden äventyrsfantasy om bröder, familj och svåra val. Passar från 12 år.</p><a href="/en-faders-val.html">Läs om boken →</a></article>
-    <article class="card"><p class="card-kicker">Historisk roman</p><h3>The Coal Mirrors</h3><p>Engelsk alternativhistoria om Tristan, Kristina och Romanovfamiljen. Finns som e-bok och tryckt utgåva.</p><a href="/the-coal-mirrors.html">Läs om boken →</a></article>
-    <article class="card"><p class="card-kicker">Barnbok</p><h3>Blå musslan</h3><p>Oliver-serien, bok 1. Oliver och Rina följer spåren efter försvunna barn.</p><a href="/bla-musslan.html">Läs om boken →</a></article>
-    <article class="card"><p class="card-kicker">Spela</p><h3>Interaktiva äventyr</h3><p>Grimms spår, Eldsnatten, Ruinstaden, Det kidnappade barnet, Norrland ner, Charls order, Stilla havet 1941 och Skogens Hemlighet. Du väljer vägen.</p><a class="btn" href="https://spela.incoetussalvo.se">Öppna spelen</a><p><a href="/interaktiva-aventyr.html">Se äventyren →</a></p></article>
+
+<section class="wrap home-catalog" aria-labelledby="bocker-heading">
+  <div class="eyebrow">Köp</div>
+  <h2 id="bocker-heading">Böckerna</h2>
+  <p class="section-intro">Fyra böcker av Marko Luttinen. Alla passar från 12 år. Köpet görs hos Amazon.</p>
+  <div class="buy-grid">
+    <article class="card buy-card">
+      <a href="/svarta-pilarna.html"><img src="/assets/svarta-pilarna.webp" alt="Bokomslaget till Svarta pilarna av Marko Luttinen" width="540" height="810" loading="lazy" decoding="async"></a>
+      <p class="card-kicker">Fantasy · från 12 år</p>
+      <h3><a href="/svarta-pilarna.html">Svarta pilarna</a></h3>
+      <p>Bok 1 om Marcus Wrensk. Det förflutna har inte släppt taget.</p>
+      <p class="related-line">I samma värld: <a href="https://spela.incoetussalvo.se/story/grimms-spar">Spela Grimms spår</a></p>
+      <div class="buy-row">
+        <a class="btn" href="https://www.amazon.se/dp/919920293X" rel="noopener noreferrer" target="_blank">Köp tryckt</a>
+        <a class="btn secondary" href="https://www.amazon.com/dp/B0HQ1LBQK3" rel="noopener noreferrer" target="_blank">Köp Kindle</a>
+      </div>
+    </article>
+    <article class="card buy-card">
+      <a href="/en-faders-val.html"><img src="/assets/en-faders-val.webp" alt="Bokomslaget till En faders val av Marko Luttinen" width="540" height="810" loading="lazy" decoding="async"></a>
+      <p class="card-kicker">Fantasy · från 12 år</p>
+      <h3><a href="/en-faders-val.html">En faders val</a></h3>
+      <p>Bok 2 i Marcus-serien. Inbunden äventyrsfantasy om bröder och svåra val.</p>
+      <p class="related-line">I samma värld: <a href="https://spela.incoetussalvo.se/story/eldsnatten">Eldsnatten</a></p>
+      <div class="buy-row">
+        <a class="btn" href="https://www.amazon.se/dp/9199202948" rel="noopener noreferrer" target="_blank">Köp inbunden</a>
+      </div>
+    </article>
+    <article class="card buy-card">
+      <a href="/bla-musslan.html"><img src="/assets/bla-musslan.webp" alt="Bokomslaget till Blå musslan av Marko Luttinen" width="794" height="1225" loading="lazy" decoding="async"></a>
+      <p class="card-kicker">Äventyr · från 12 år</p>
+      <h3><a href="/bla-musslan.html">Blå musslan</a></h3>
+      <p>Oliver-serien, bok 1. Oliver och Rina följer spåren efter försvunna barn.</p>
+      <p class="related-line">I samma värld: <a href="https://spela.incoetussalvo.se/story/det-kidnappade-barnet">Det kidnappade barnet</a></p>
+      <div class="buy-row">
+        <a class="btn" href="https://www.amazon.se/dp/9199202905" rel="noopener noreferrer" target="_blank">Köp pocket</a>
+      </div>
+    </article>
+    <article class="card buy-card">
+      <a href="/the-coal-mirrors.html"><img src="/assets/coal-mirrors.webp" alt="Bokomslaget till den engelska romanen The Coal Mirrors av Marko Luttinen" width="865" height="1296" loading="lazy" decoding="async"></a>
+      <p class="card-kicker">Historisk roman · från 12 år</p>
+      <h3><a href="/the-coal-mirrors.html"><span lang="en">The Coal Mirrors</span></a></h3>
+      <p>Engelsk roman om Romanovfamiljen och en annan möjlig framtid.</p>
+      <p class="related-line"><a href="/coal-mirrors-trailer-1.mp4">Se boktrailern</a></p>
+      <div class="buy-row">
+        <a class="btn" href="https://www.amazon.se/dp/9199202921" rel="noopener noreferrer" target="_blank">Köp tryckt</a>
+        <a class="btn secondary" href="https://www.amazon.com/dp/B0HND6MM49" rel="noopener noreferrer" target="_blank">Köp Kindle</a>
+      </div>
+    </article>
   </div>
 </section>
+
+<section class="wrap home-catalog" aria-labelledby="spela-heading">
+  <div class="eyebrow">Prova</div>
+  <h2 id="spela-heading">Äventyr att spela</h2>
+  <p class="section-intro">Grimms spår är gratis. Fler äventyr köps i spelet. Charls order och Norrland ner är 15+.</p>
+  <div class="play-tease">
+    <article class="card">
+      <p class="card-kicker">Gratis · 12+</p>
+      <h3>Grimms spår</h3>
+      <p>Grimm ligger inte vid dörren. Marcus stannar med handen på regeln.</p>
+      <p class="related-line">Samma värld som <a href="/svarta-pilarna.html">Svarta pilarna</a></p>
+      <a class="btn" href="https://spela.incoetussalvo.se/story/grimms-spar">Spela gratis</a>
+    </article>
+    <article class="card">
+      <p class="card-kicker">Köps i spelet · 12+</p>
+      <h3>Eldsnatten</h3>
+      <p>Svarta Pilarnas fall. Du är Marcus Wrensk.</p>
+      <p class="related-line">Samma värld som <a href="/en-faders-val.html">En faders val</a></p>
+      <a class="btn secondary" href="https://spela.incoetussalvo.se/story/eldsnatten">Spela</a>
+    </article>
+    <article class="card">
+      <p class="card-kicker">Köps i spelet · 12+</p>
+      <h3>Det kidnappade barnet</h3>
+      <p>När Elina försvinner från Vindskär följer Oliver spåren.</p>
+      <p class="related-line">Samma värld som <a href="/bla-musslan.html">Blå musslan</a></p>
+      <a class="btn secondary" href="https://spela.incoetussalvo.se/story/det-kidnappade-barnet">Spela</a>
+    </article>
+  </div>
+  <p><a class="text-link" href="/interaktiva-aventyr.html">Alla äventyr</a></p>
+</section>
+
 <section class="wrap home-catalog" aria-labelledby="bloggen-heading">
   <div class="eyebrow">Läs vidare</div>
   <h2 id="bloggen-heading">Från bloggen</h2>
-  <p>Det senaste inlägget, och guider till böcker som passar från 12 år.</p>
+  <p class="section-intro">De tre senaste inläggen.</p>
   <div class="grid">
-    <article class="card"><p class="card-kicker">Nyhet · 30 november 2026</p><h3>En faders val av Marko Luttinen finns nu som inbunden bok</h3><p>Den inbundna utgåvan av En faders val är ute. Bok 2 i Marcus-serien, en svensk äventyrsfantasy från 12 år.</p><a href="/blogg/en-faders-val.html">Läs inlägget →</a></article>
-    <article class="card"><p class="card-kicker">Äventyr · 27 november 2026</p><h3>Blå musslan av Marko Luttinen: äventyrsbok från 12 år</h3><p>Blå musslan av Marko Luttinen är en svensk äventyrsbok från 12 år. Bok 1 i Oliver-serien, där Oliver och Rina följer spåren efter försvunna barn.</p><a href="/blogg/bla-musslan.html">Läs inlägget →</a></article>
-    <article class="card"><p class="card-kicker">Lästips · 26 november 2026</p><h3>Böcker för 12-åringar: tre att börja med</h3><p>Böcker för 12-åringar från In Coetus Salvo: svensk fantasy, ett historiskt äventyr och en engelsk roman. Alla passar från 12 år.</p><a href="/blogg/bocker-for-12-aringar.html">Läs inlägget →</a></article>
+    <article class="card"><p class="card-kicker">30 november 2026</p><h3>En faders val av Marko Luttinen finns nu som inbunden bok</h3><p>Bok 2 i Marcus-serien, en svensk äventyrsfantasy från 12 år.</p><a href="/blogg/en-faders-val.html">Läs inlägget</a></article>
+    <article class="card"><p class="card-kicker">27 november 2026</p><h3>Blå musslan av Marko Luttinen: äventyrsbok från 12 år</h3><p>Bok 1 i Oliver-serien, där Oliver och Rina följer spåren efter försvunna barn.</p><a href="/blogg/bla-musslan.html">Läs inlägget</a></article>
+    <article class="card"><p class="card-kicker">26 november 2026</p><h3>Böcker för 12-åringar: tre att börja med</h3><p>Svensk fantasy, ett historiskt äventyr och en engelsk roman. Alla passar från 12 år.</p><a href="/blogg/bocker-for-12-aringar.html">Läs inlägget</a></article>
   </div>
-  <p><a class="text-link" href="/blogg/index.html">Alla inlägg →</a></p>
+  <p><a class="text-link" href="/blogg/index.html">Alla inlägg</a></p>
 </section>
-<section class="wrap closing-strip"><span>Böcker att läsa. Äventyr att välja.</span><span class="closing-links"><a href="/bocker.html">Böckerna →</a><a href="https://spela.incoetussalvo.se">Öppna spelen</a><a href="/interaktiva-aventyr.html">Äventyren →</a></span></section>
+
+<section class="wrap trust-strip" aria-labelledby="forlaget-heading">
+  <div class="eyebrow">Förlaget</div>
+  <h2 id="forlaget-heading">In Coetus Salvo</h2>
+  <p>In Coetus Salvo är Marko Luttinens förlag, en enskild firma i Helsingborg. Han är lärare och författare. Böckerna passar från 12 år och säljs via Amazon. Äventyren spelas i webbläsaren, och det första är gratis. <a class="text-link" href="/om-oss.html">Om oss</a> · <a class="text-link" href="/kontakt.html">Kontakt</a> · <a class="text-link" href="https://www.amazon.com/author/markoluttinen" target="_blank" rel="noopener noreferrer">Författarsidan på Amazon</a></p>
+</section>
 
 </main>
 <footer class="footer"><div class="wrap footer-grid">
-<div><strong class="footer-name">IN COETUS SALVO</strong><small>Böcker · Interaktiva Äventyr</small></div>
-<div class="footer-links"><a href="https://spela.incoetussalvo.se">Spela</a><a href="/bocker.html">Böcker</a><a href="/interaktiva-aventyr.html">Äventyr</a><a href="/privacy.html">Integritet</a><a href="/terms.html">Villkor</a><a href="/kontakt.html">Kontakt</a></div>
-<div class="footer-social" aria-label="Sociala medier"><span>Följ oss:</span><a href="https://www.facebook.com/share/1FuS9deZ92/" target="_blank" rel="noopener noreferrer">Facebook ↗</a><a href="https://www.tiktok.com/@incoetussalvo" target="_blank" rel="noopener noreferrer">TikTok ↗</a><a href="https://www.instagram.com/incoetussalvo" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram ↗</a></div>
+<div><strong class="footer-name">IN COETUS SALVO</strong><small>Böcker och interaktiva äventyr</small></div>
+<div class="footer-links"><a href="/bocker.html">Böcker</a><a href="/interaktiva-aventyr.html">Spela</a><a href="/blogg/index.html">Blogg</a><a href="/privacy.html">Integritet</a><a href="/terms.html">Villkor</a><a href="/kontakt.html">Kontakt</a></div>
+<div class="footer-social" aria-label="Sociala medier"><span>Följ oss:</span><a href="https://www.facebook.com/share/1FuS9deZ92/" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.tiktok.com/@incoetussalvo" target="_blank" rel="noopener noreferrer">TikTok</a><a href="https://www.instagram.com/incoetussalvo" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a></div>
 </div><div class="wrap copyright">© 2026 In Coetus Salvo · Marko Luttinen</div></footer>
 </body>
 </html>

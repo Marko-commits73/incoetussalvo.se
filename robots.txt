@@ -1,3 +1,6 @@
+# Digital Skrivbok, SportWatch, Produktkedjan och gamla utkast är noindex.
+# De lämnas crawl-bara så att noindex kan läsas. De finns inte i menyn eller i sitemap.xml.
+
 User-agent: *
 Allow: /
 
