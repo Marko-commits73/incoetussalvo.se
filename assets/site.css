@@ -111,3 +111,39 @@ blockquote p{color:var(--text)}
 .closing-links{display:flex;flex-wrap:wrap;gap:8px 18px}
 .books-head-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:9px;margin-top:18px}.books-head-actions .btn{margin:0}
 @media(max-width:740px){.choice-card{min-height:0}.choice-copy h3{font-size:26px}}
+
+/* Hub: dörrar, köp och förtroende. En tredje dörr, till exempel Butik, kan läggas till som ännu en .image-tile när den har innehåll. Rita inte en tom dörr. */
+.poster-copy h1.hub-title{font-size:clamp(36px,4.8vw,62px);max-width:16ch}
+.hub-value{max-width:38rem}
+.door-grid{margin-top:8px}
+.buy-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:26px}
+.buy-card{display:flex;flex-direction:column}
+.buy-card img{width:auto;max-width:100%;height:250px;object-fit:contain;margin:0 auto 12px}
+.buy-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.buy-row .btn{margin:0}
+.related-line{font-size:15px;margin:10px 0}
+.related-line a,.choice-related a{color:var(--gold);font-weight:700}
+.play-tease{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:26px}
+.choice-main{display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:8px;flex:1;width:100%;min-height:250px;text-decoration:none;color:inherit}
+.choice-main:hover,.choice-main:focus-visible{color:inherit}
+.choice-main:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.choice-related{margin:14px 0 0;font-size:14px;line-height:1.45;text-align:center}
+.trust-strip{border-top:1px solid var(--line);padding:28px 0 48px}
+.trust-strip p{max-width:46rem;margin-bottom:0}
+.section-intro{max-width:42rem}
+@media(max-width:740px){
+  .buy-grid,.play-tease{grid-template-columns:1fr}
+  .buy-card img{height:220px}
+  .poster-copy h1.hub-title{font-size:clamp(34px,9vw,48px)}
+  .choice-main{min-height:0}
+}
+@media(max-width:420px){
+  .menu{gap:8px 14px}
+  .menu a{font-size:15px}
+  .buy-row .btn{font-size:14px}
+}
+.choice-showcase .choice-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+.adventure-hero-copy h1{font-size:clamp(42px,6vw,72px)}
+@media(max-width:740px){
+  .choice-showcase .choice-cards{grid-template-columns:1fr}
+}
