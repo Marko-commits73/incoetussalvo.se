@@ -147,3 +147,28 @@ blockquote p{color:var(--text)}
 @media(max-width:740px){
   .choice-showcase .choice-cards{grid-template-columns:1fr}
 }
+
+/* Digital Skrivbok. SportWatch är kvar dold och har ingen plats i listan. */
+.app-feature-layout{display:grid;grid-template-columns:minmax(200px,280px) minmax(0,1fr);gap:36px;align-items:center;padding-bottom:80px}
+.app-feature-page{padding-bottom:0}
+.app-feature-layout .app-gallery-info{padding:0}
+.app-icon-stage{display:grid;place-items:center;min-height:280px;border-radius:14px;border:1px solid #3d4b5f;background:radial-gradient(circle at 50% 45%,#4a5a6e,#1b2d40 50%,#111824 84%)}
+.app-icon{width:180px;height:180px;border-radius:40px;display:block;box-shadow:0 18px 40px #000a}
+.store-badges{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin:14px 0 8px}
+.store-badge{display:inline-flex;line-height:0;text-decoration:none;border-radius:7px}
+.store-badge img{display:block;height:44px;width:auto}
+.store-badge:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.app-availability{color:var(--text);margin:8px 0 0}
+.app-home-card{display:grid;grid-template-columns:148px minmax(0,1fr);gap:22px;align-items:center;max-width:760px}
+.app-home-card .app-icon{width:148px;height:148px;border-radius:32px;margin:0;object-fit:cover}
+.app-home-copy{min-width:0}
+.app-home-copy h3{margin-top:0}
+.apps-hero p{max-width:42rem;margin-left:auto;margin-right:auto}
+@media(max-width:740px){
+  .app-feature-layout{grid-template-columns:1fr;gap:18px;padding-bottom:48px}
+  .app-icon-stage{min-height:200px}
+  .app-icon{width:132px;height:132px;border-radius:30px}
+  .app-home-card{grid-template-columns:1fr;justify-items:start}
+  .app-home-card .app-icon{width:112px;height:112px;border-radius:26px}
+  .apps-hero p{font-size:17px}
+}
