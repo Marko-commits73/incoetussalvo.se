@@ -172,3 +172,24 @@ blockquote p{color:var(--text)}
   .app-home-card .app-icon{width:112px;height:112px;border-radius:26px}
   .apps-hero p{font-size:17px}
 }
+
+.poster-hero-grid{grid-template-columns:minmax(0,1.15fr) minmax(160px,280px)}
+.poster-cover{justify-self:end}
+.poster-cover img{width:min(100%,280px);height:auto;display:block;border-radius:4px}
+.play-tease{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+img.play-shot{width:100%;max-width:240px;height:280px;object-fit:cover;object-position:top center;border-radius:8px;display:block;margin:0 0 12px}
+.buy-note{margin:10px 0 0;color:var(--muted);font-size:14px;line-height:1.45}
+.buyer-block p{max-width:42rem}
+.app-apart{background:#101820;border-block:1px solid #314050}
+.app-apart .home-catalog{padding-top:28px}
+.app-shots{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0 16px}
+.app-shots img{width:132px;height:auto;border-radius:14px;border:1px solid var(--line);background:#f4efe6}
+.faq details{border-top:1px solid var(--line);padding:12px 0}
+.faq summary{cursor:pointer;font-weight:650}
+.faq details p{margin:8px 0 0}
+@media(max-width:740px){
+  .poster-hero-grid{grid-template-columns:1fr}
+  .poster-cover{justify-self:start;margin-top:8px}
+  .poster-cover img{width:148px}
+  .app-shots img{width:120px}
+}
