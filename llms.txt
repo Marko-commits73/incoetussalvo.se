@@ -45,3 +45,4 @@ Textspel på svenska på https://spela.incoetussalvo.se. Grimms spår, Skogens H
 - [Blogg](https://incoetussalvo.se/blogg/index.html): Inlägg om böckerna, läsning från 12 år och de interaktiva äventyren.
 - [Vanliga frågor](https://incoetussalvo.se/vanliga-fragor.html): Svar om böcker, textspel, Digital Skrivbok och kontakt.
 - [För föräldrar, lärare och bibliotek](https://incoetussalvo.se/for-foraldrar.html): Ålder, spel och köp för den som väljer läsning.
+- [För lärare](https://incoetussalvo.se/for-larare.html): Skogsvandringen och allemansrätten, Grimms spår i svenskundervisningen och Digital Skrivbok för bokstäver.
